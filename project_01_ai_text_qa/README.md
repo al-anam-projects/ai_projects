@@ -1,25 +1,38 @@
-🤖 AI Chatbot
 
-An AI-powered chatbot built using Streamlit, FastAPI, and Google Gemini API.
+# 🤖 AI Chatbot
+
+An AI-powered chatbot built using **Streamlit, FastAPI, and Google Gemini API**.
 
 Ask questions and get AI-generated answers through a simple, user-friendly interface.
 
-✨ Features
-🤖 AI-powered question answering
-⚡ FastAPI backend integration
-💬 Simple Streamlit frontend
-🎨 Dark mode interface
-🔄 Real-time API communication
-📦 Separate frontend and backend environments
-🛠️ Tech Stack
-Technology	Purpose
-Python	Programming Language
-Streamlit	Frontend
-FastAPI	Backend
-Gemini API	AI Responses
-Requests	API Communication
-📂 Project Structure
-text
+---
+
+## ✨ Features
+
+- 🤖 AI-powered question answering
+- ⚡ FastAPI backend integration
+- 💬 Simple Streamlit frontend
+- 🎨 Dark mode interface
+- 🔄 Real-time API communication
+- 📦 Separate frontend and backend environments
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming Language |
+| Streamlit | Frontend |
+| FastAPI | Backend |
+| Gemini API | AI Responses |
+| Requests | API Communication |
+
+---
+
+## 📂 Project Structure
+
+```text
 AI-Chatbot/
 │
 ├── frontend/
@@ -35,15 +48,22 @@ AI-Chatbot/
 │
 ├── .gitignore
 └── README.md
+```
 
-⚙️ Installation & Setup
-1. Clone Repository
-bash
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone Repository
+
+```bash
 git clone YOUR_REPOSITORY_URL
 cd AI-Chatbot
+```
 
-2. Setup Backend
-bash
+### 2. Setup Backend
+
+```bash
 cd backend
 
 python -m venv venv
@@ -51,21 +71,23 @@ python -m venv venv
 venv\Scripts\activate
 
 pip install -r requirements.txt
+```
 
+### Start FastAPI
 
-Start FastAPI:
-
-bash
+```bash
 uvicorn main:app --reload
+```
 
+Backend URL:
 
-Backend URL: http://127.0.0.1:8000
+`http://127.0.0.1:8000`
 
-3. Setup Frontend
+### 3. Setup Frontend
 
 Open a new terminal.
 
-bash
+```bash
 cd frontend
 
 python -m venv venv
@@ -73,27 +95,39 @@ python -m venv venv
 venv\Scripts\activate
 
 pip install -r requirements.txt
+```
 
+### Start Streamlit
 
-Start Streamlit:
-
-bash
+```bash
 streamlit run app.py
+```
 
-🔐 API Configuration
+---
+
+## 🔐 API Configuration
 
 Configure your Gemini API key securely using environment variables or a local secrets file.
 
-Never upload API keys, passwords, or secret credentials to GitHub.
-🚀 How It Works
-User enters a question in Streamlit.
-Streamlit sends the question to FastAPI using a POST request.
-FastAPI processes the question using Gemini API.
-Gemini generates an AI response.
-FastAPI returns the answer as JSON.
-Streamlit displays the AI answer.
-👨‍💻 Author
+**Important:** Never upload API keys, passwords, or secret credentials to GitHub.
 
-Your Name
+---
+
+## 🚀 How It Works
+
+1. User enters a question in Streamlit.
+2. Streamlit sends the question to FastAPI using a POST request.
+3. FastAPI processes the question using Gemini API.
+4. Gemini generates an AI response.
+5. FastAPI returns the answer as JSON.
+6. Streamlit displays the AI answer.
+
+---
+
+## 👨‍💻 Author
+
+**Your Name**
+
+---
 
 ⭐ If you like this project, consider giving it a star!
