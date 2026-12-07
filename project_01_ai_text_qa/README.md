@@ -1,15 +1,24 @@
 🤖 AI Chatbot
 
-A simple AI-powered chatbot built using Streamlit, FastAPI, and Gemini API.
+An AI-powered chatbot built using Streamlit, FastAPI, and Google Gemini API.
 
-🚀 Technologies Used
-Python
-Streamlit (Frontend)
-FastAPI (Backend)
-Gemini API
-Requests
-Git and GitHub
-📁 Project Structure
+Ask questions and get AI-generated answers through a simple, user-friendly interface.
+
+✨ Features
+🤖 AI-powered question answering
+⚡ FastAPI backend integration
+💬 Simple Streamlit frontend
+🎨 Dark mode interface
+🔄 Real-time API communication
+📦 Separate frontend and backend environments
+🛠️ Tech Stack
+Technology	Purpose
+Python	Programming Language
+Streamlit	Frontend
+FastAPI	Backend
+Gemini API	AI Responses
+Requests	API Communication
+📂 Project Structure
 text
 AI-Chatbot/
 │
@@ -27,30 +36,20 @@ AI-Chatbot/
 ├── .gitignore
 └── README.md
 
-⚙️ Installation
-1. Clone the repository
+⚙️ Installation & Setup
+1. Clone Repository
 bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone YOUR_REPOSITORY_URL
 cd AI-Chatbot
 
-2. Run Backend (FastAPI)
+2. Setup Backend
 bash
 cd backend
 
 python -m venv venv
 
-
-Activate environment:
-
-Windows:
-
-bash
 venv\Scripts\activate
 
-
-Install dependencies:
-
-bash
 pip install -r requirements.txt
 
 
@@ -62,27 +61,17 @@ uvicorn main:app --reload
 
 Backend URL: http://127.0.0.1:8000
 
-3. Run Frontend (Streamlit)
+3. Setup Frontend
 
-Open another terminal:
+Open a new terminal.
 
 bash
 cd frontend
 
 python -m venv venv
 
-
-Activate environment:
-
-Windows:
-
-bash
 venv\Scripts\activate
 
-
-Install dependencies:
-
-bash
 pip install -r requirements.txt
 
 
@@ -91,16 +80,20 @@ Start Streamlit:
 bash
 streamlit run app.py
 
-✨ Features
-User question input
-FastAPI backend integration
-Gemini AI-powered answers
-AI response display
-Dark theme interface
 🔐 API Configuration
 
-Configure your Gemini API key securely using environment variables. Never upload API keys or secrets to GitHub.
+Configure your Gemini API key securely using environment variables or a local secrets file.
 
+Never upload API keys, passwords, or secret credentials to GitHub.
+🚀 How It Works
+User enters a question in Streamlit.
+Streamlit sends the question to FastAPI using a POST request.
+FastAPI processes the question using Gemini API.
+Gemini generates an AI response.
+FastAPI returns the answer as JSON.
+Streamlit displays the AI answer.
 👨‍💻 Author
 
 Your Name
+
+⭐ If you like this project, consider giving it a star!
