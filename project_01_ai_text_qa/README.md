@@ -57,8 +57,9 @@ AI-Chatbot/
 ### 1. Clone Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd AI-Chatbot
+git https://github.com/al-anam-projects/ai_projects.git
+cd ai_projects
+cd project_01_ai_text_qa
 ```
 
 ### 2. Setup Backend
@@ -126,7 +127,7 @@ Configure your Gemini API key securely using environment variables or a local se
 
 ## 👨‍💻 Author
 
-**Your Name**
+MOHAMMED ZAHEER HUSSAIN M
 
 ---
 
